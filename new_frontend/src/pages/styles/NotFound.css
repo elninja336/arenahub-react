@@ -1,0 +1,133 @@
+/* Container */
+.min-h-screen {
+  min-height: 100vh;
+}
+
+.flex {
+  display: flex;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.bg-gray-100 {
+  background-color: #f3f4f6;
+}
+
+/* Text Center */
+.text-center {
+  text-align: center;
+}
+
+/* Margins */
+.mb-8 {
+  margin-bottom: 2rem;
+}
+
+.mb-4 {
+  margin-bottom: 1rem;
+}
+
+.mb-2 {
+  margin-bottom: 0.5rem;
+}
+
+/* Typography */
+.text-6xl {
+  font-size: 4rem;
+  line-height: 1;
+}
+
+.text-2xl {
+  font-size: 1.5rem;
+  line-height: 2rem;
+}
+
+.font-bold {
+  font-weight: 700;
+}
+
+.font-semibold {
+  font-weight: 600;
+}
+
+.text-gray-800 {
+  color: #1f2937;
+}
+
+.text-gray-600 {
+  color: #4b5563;
+}
+
+.text-gray-500 {
+  color: #6b7280;
+}
+
+/* Buttons Container */
+.space-x-4 > * + * {
+  margin-left: 1rem;
+}
+
+/* Button Base */
+button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out, transform 0.2s ease-in-out;
+}
+
+/* Home Button */
+.bg-blue-600 {
+  background-color: #2563eb;
+  color: #fff;
+}
+
+.bg-blue-600:hover,
+.hover\:bg-blue-700:hover {
+  background-color: #1d4ed8;
+  transform: scale(1.05);
+}
+
+/* Back Button */
+.bg-gray-600 {
+  background-color: #4b5563;
+  color: #fff;
+}
+
+.bg-gray-600:hover,
+.hover\:bg-gray-700:hover {
+  background-color: #374151;
+  transform: scale(1.05);
+}
+
+/* Transition Utility */
+.transition-colors {
+  transition: background-color 0.3s ease-in-out, transform 0.2s ease-in-out;
+}
+
+/* Rounded */
+.rounded-lg {
+  border-radius: 0.5rem;
+}
+
+/* Padding */
+.px-6 {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.py-3 {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
